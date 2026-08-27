@@ -1,0 +1,7 @@
+{
+  "default_symbol": "BTCUSDT",
+  "default_interval": "1d",
+  "short_window": 5,
+  "long_window": 20,
+  "initial_cash": 10000
+}
